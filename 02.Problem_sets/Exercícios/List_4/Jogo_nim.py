@@ -1,7 +1,8 @@
 # Exercicio programa completo - curso de Python do IME-USP
+# Blibiotecas:
+import time
 
 # Definindo as funções do jogo do NIM
-
 # Como o computador jogará
   
 def computador_escolhe_jogada(n, m):
@@ -37,6 +38,8 @@ def partida():
         print("Computador começa!")
         vez_do_computador = True
     while n > 0:
+        print("Computador pensando...")
+        time.sleep(1.5)
         if vez_do_computador:
             jogada = computador_escolhe_jogada(n, m)
             n = n - jogada 
@@ -80,9 +83,17 @@ def campeonato():
     print("**** Final do campeonato! ****")
     print(f"Placar: Você {placar['Usuário']} X {placar['Computador']} Computador")
    
- 
+# Esperienciação do jogo
+def mostrar_tabuleiro(n):
+    print("\n" + " 🪙 " * n)  # ou " | " * n se o terminal não exibir emojis
+    print(f"Peças na mesa: {n}\n")
+    
+    
+# Interação com o usuário
 print("Bem-vindo ao jogo do NIM! Escolha:")
+time.sleep(1.5)
 print("1 - para jogar uma partida isolada")
+time.sleep(1.5)
 start = int(input("2 - para jogar um campeonato "))
 
  #Partida isolada ou campeonato
