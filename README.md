@@ -1,10 +1,11 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# Lógica de Programação
-=======
-# IME---USP-Introduction-to-Computer-Science-with-Python-Part-1
-Solutions, notes, and problem sets (Introduction to Computer Science and Programming in Python).
->>>>>>> 3bcae38693745a3f8c2d9f0a6106d1d66747ca21
-=======
-# Programming logic
->>>>>>> df4bcd9f6f227514e2da4977290801eac37d29f9
+# Introduction to Computer Science with Python (Part 1)
+
+Repository containing exercises, notes, and problem sets from the IME-USP course.
+
+## Folder Structure
+* **01.Lectures:** Code and examples followed during the classes.
+* **02.Problem_sets:** Solutions to exercise lists and challenges.
+
+## Technologies Used
+* Python 3
+* Conda / VS Code
