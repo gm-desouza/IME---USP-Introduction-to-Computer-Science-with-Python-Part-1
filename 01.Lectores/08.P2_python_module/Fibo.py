@@ -1,21 +1,16 @@
-# Fibonacci numbers module
-# Extraído da documentação oficial de Python 3
+# Módulo de números de Fibonacci
 
-def fib(n):    # write Fibonacci series up to n
+def fib(n):
     a, b = 0, 1
     while b < n:
         print(b, end=' ')
-        a, b = b, a+b
+        a, b = b, a + b
     print()
 
-def fib2(n):   # return Fibonacci series up to n
+def fib2(n):
     result = []
     a, b = 0, 1
     while b < n:
         result.append(b)
-        a, b = b, a+b
-    return result
-
-if __nome__ == "__main__":
-    import sys
-    fib(int(sys.argr[1]))
+        a, b = b, a + b
+    return result 
